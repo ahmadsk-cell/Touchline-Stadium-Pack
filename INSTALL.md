@@ -4,10 +4,12 @@ Use SP Football Life 2027 with Sider and Stadium Server enabled. You do not need
 
 ## Download
 
-Get **Touchline-Arena-FL27-v0.1.0-beta.1.zip** from the [beta release](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases/tag/v0.1.0-beta.1). The optional SHA-256 file lets you verify the download. To check it in PowerShell, run the following from the download folder and compare the result to the checksum file.
+Open [Releases](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) and choose a version. Under **Assets**, download **Touchline-Arena-FL27-v1.0.0.zip** for version 1.0.0. GitHub’s source archives contain the guides and previews only.
+
+To verify the download, compare the result of this PowerShell command with the matching `.sha256` file. For another version, substitute its ZIP filename.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v0.1.0-beta.1.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v1.0.0.zip
 ```
 
 ## Add the stadium
