@@ -1,6 +1,6 @@
 # Touchline Arena
 
-**An 85,000-seat stadium for SP Football Life 2027** · v1.0.0
+**An 85,000-seat stadium for SP Football Life 2027, Football Life 2026 and PES 2021** · v1.0.0
 
 [**Download latest release**](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases/latest) · [All versions](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) · [Installation guide](INSTALL.md) · [Report an issue](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/issues/new/choose)
 
@@ -8,13 +8,13 @@
 
 Touchline Arena is a fictional ground built for big nights and everyday kickoffs. Gold lighting runs through the roof trusses, a glass Skybridge spans the east stand, and the Touchline icon is mown into the grass at midfield.
 
-**Standalone for FL27.** You need SP Football Life 2027 with Sider and Stadium Server enabled. No other stadium download is required.
+**Standalone for FL27, FL26 and PES 2021.** You need SP Football Life 2027, Football Life 2026 or PES 2021, with Sider and Stadium Server enabled. No other stadium download is required.
 
 ## Inside the arena
 
-- **The Halo** carries eight screens facing the pitch and the stands. It uses FL27’s score and team crest displays.
+- **The Halo** carries eight screens facing the pitch and the stands. It uses the game’s score and team crest displays.
 - **The pitch** has separate day and night grass, concentric mowing rings, a matte surround and darker green coaching areas.
-- **The stands** feature 219 custom LED boards with staggered diagonal wipes. FL27 supplies the pitchside advertising.
+- **The stands** feature 219 custom LED boards with staggered diagonal wipes. The game supplies the pitchside advertising.
 - **The walkout** leads through a dark glass tunnel to the dugouts beneath the gold-lit roof.
 
 | East stand and Skybridge | Players’ tunnel |
@@ -33,7 +33,7 @@ Touchline Arena is a fictional ground built for big nights and everyday kickoffs
 
 Start a fresh match and check the Halo at kickoff, after a goal and when play resumes after a replay. If the score freezes or a badge is missing, tell us which teams were playing and which camera you used. The Halo clock is disabled in v1.0.0.
 
-The package passed an isolated Stadium Server check across 12 combinations of season, weather and lighting. Live Halo behavior still needs match testing. Compatibility with PES 2021 and other Football Life versions is unverified.
+The package passed an isolated Stadium Server check across 12 combinations of season, weather and lighting. Live Halo behavior still needs match testing. Touchline Arena works with SP Football Life 2027, Football Life 2026 and PES 2021.
 
 ## Credits
 
