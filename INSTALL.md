@@ -4,12 +4,12 @@ Enable Sider and Stadium Server before selecting the stadium. The paths and keys
 
 ## Download
 
-Open [Releases](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) and choose a version. Under **Assets**, download **Touchline-Arena-FL27-v1.0.0.zip** for version 1.0.0. GitHub’s source archives contain the guides and previews only.
+Open [Releases](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) and choose a version. Under **Assets**, download **Touchline-Arena-FL27-v1.1.0.zip** for version 1.1.0. GitHub’s source archives contain the guides and previews only.
 
 To verify the download, compare the result of this PowerShell command with the matching `.sha256` file. For another version, substitute its ZIP filename.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v1.0.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v1.1.0.zip
 ```
 
 ## Add the stadium
@@ -26,6 +26,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v1.0.0.zip
        ├── Asset/
        └── common/
    ```
+
+### Upgrading from v1.0.0 or the public beta
+
+Keep your existing mapping if it already points to Touchline Arena in slot `009`. Replace the whole folder as described above. The new ZIP is a complete stadium. No changes to `sider.ini` or additional tournament downloads are needed.
 
 ## Competition mapping
 
@@ -62,13 +66,18 @@ Start the game with Sider and follow these steps before kickoff. These are the F
 
 To return to automatic map assignments, press **9** again in Stadium Server.
 
+## Watch the opening
+
+Start a fresh match and let the pre-match introduction run. When the game requests the supported camera sequence, it shows the aerial, entrance, roof and sideline views. The game controls the scenes that play. The day model uses Stadium Server’s seasonal AddOn folders. The night model includes the illuminated exterior.
+
 ## Troubleshooting
 
 | Symptom | What to check |
 | --- | --- |
 | No stadium in search | Check that the line has no leading `#`. In `map_competitions.txt`, keep the trailing commas. Save and press **0** in Stadium Server, then repeat the search. |
 | Default ground appears | Check for a nested `Touchline Arena\Touchline Arena` folder and confirm the stadium ID is `009`. |
-| Daytime grass looks wrong | Check that the ZIP’s `AddOn` folder is present. |
+| No new opening | Confirm Stadium Server selected Touchline Arena. Check that both camera files starting with `ent_001_view_` are in `common\demo\fixdemo\ent\cut_data` under the stadium. Other camera mods can override this sequence. |
+| Daytime grass or exterior looks wrong | Keep the full `AddOn` folder, including `addon_config.ini` and both `Summer_Day` and `Winter_Day` beneath `TouchlineGrass\009`. |
 | Score or crest looks wrong | Capture a screenshot and report the competition, teams, match time and camera. The Halo clock is disabled. |
 
 ## Uninstall
@@ -77,4 +86,4 @@ With the game and Sider closed, move the Touchline Arena folder out of the stadi
 
 ## Credits
 
-Based on assets from the Allianz Field stadium mod.
+Based on assets from the Allianz Field stadium mod. The new opening uses custom Touchline camera movements with timing and channel layout adapted from the Santiago Bernabéu stadium mod.
