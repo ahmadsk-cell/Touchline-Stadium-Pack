@@ -1,6 +1,6 @@
 # Installing Touchline Arena
 
-Enable Sider and Stadium Server before selecting the stadium. The paths and keys below are for FL27. You do not need Allianz Field, Python or a separate installer.
+Touchline Arena works with SP Football Life 2027, Football Life 2026 and PES 2021. Enable Sider and Stadium Server before selecting the stadium. The paths and keys below are shown for FL27; on FL26 and PES 2021, use the same steps in that game’s `SiderAddons` folder. You do not need Allianz Field, Python or a separate installer.
 
 ## Download
 
@@ -35,7 +35,7 @@ Keep your existing mapping if it already points to Touchline Arena in slot `009`
 
 **Already added Touchline Arena to `map_teams.txt`?** Keep that entry and skip to [Select the stadium in game](#select-the-stadium-in-game). You only need one mapping for manual selection.
 
-For manual selection in FL27, add this line once to `SiderAddons\content\stadiums\map_competitions.txt` and save the file.
+For manual selection, add this line once to `SiderAddons\content\stadiums\map_competitions.txt` and save the file.
 
 ```text
 0, 009, Touchline Arena, Touchline Arena, , ,
@@ -55,7 +55,7 @@ If you prefer to use `map_teams.txt` for manual selection, add this line there i
 
 ## Select the stadium in game
 
-Start the game with Sider and follow these steps before kickoff. These are the FL27 keys. If your setup uses different bindings, follow the prompts in the overlay.
+Start the game with Sider and follow these steps before kickoff. These are the FL27 keys. If your game or setup uses different bindings, follow the prompts in the overlay.
 
 1. Press **Spacebar** to open the Sider overlay.
 2. Press **1** until you see **Stadium Server**.
