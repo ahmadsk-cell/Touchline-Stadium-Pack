@@ -62,3 +62,9 @@ Based on assets from the Allianz Field stadium mod. The new opening uses custom 
 Stadium design and branding by Touchline. The arena features Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server teams for the tools that make stadium mods possible.
 
 Touchline Arena is an independent community project. This repository hosts downloads, guides and issue reports.
+
+## License
+
+Touchline’s original contributions to this stadium are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, modify and share them for noncommercial purposes under those terms. When sharing, include the license text or its official URL and retain the Required Notice in the license file.
+
+Third-party stadium assets, camera work, game content and trademarks remain subject to their owners’ terms.
