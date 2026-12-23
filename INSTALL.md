@@ -1,89 +1,97 @@
-# Installing Touchline Arena
+# Installing the Touchline Stadium Pack
 
-Touchline Arena works with SP Football Life 2027, Football Life 2026 and PES 2021. Enable Sider and Stadium Server before selecting the stadium. The paths and keys below are shown for FL27; on FL26 and PES 2021, use the same steps in that game’s `SiderAddons` folder. You do not need Allianz Field, Python or a separate installer.
+Use Sider with Stadium Server enabled. These paths and keys are for SP Football Life 2027. For Touchline Arena on FL26 or PES 2021, use your own Stadium Server root and overlay bindings. The combined pack and ASK Andalus Park were checked on FL27 only.
 
 ## Download
 
-Open [Releases](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) and choose a version. Under **Assets**, download **Touchline-Arena-FL27-v1.1.0.zip** for version 1.1.0. GitHub’s source archives contain the guides and previews only.
+Open the [latest release](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) and choose the pack or an individual stadium under **Assets**. GitHub’s automatic **Source code** archives only contain the guides and previews.
 
-To verify the download, compare the result of this PowerShell command with the matching `.sha256` file. For another version, substitute its ZIP filename.
+Already have Touchline Arena v1.1.0? Download only ASK Andalus Park. Both grounds are standalone. No extra stadium, tournament, Python installation or separate Lua module is needed.
+
+To verify a ZIP, compare its hash with the matching line in `SHA256SUMS.txt` on the same release. Substitute the filename you downloaded.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Arena-FL27-v1.1.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Touchline-Stadium-Pack-v1.2.0.zip
 ```
 
 ## Add the stadium
 
-1. Close the game and Sider. Open `SiderAddons\content\stadiums` and back up the mapping file you plan to edit. Move any previous Touchline Arena folder outside the stadiums directory.
-2. Extract the ZIP directly into `SiderAddons\content\stadiums`. The ZIP already contains the `Touchline Arena` folder.
+1. Close the game and Sider. Back up your map files. If upgrading, move the old folder for each stadium you plan to replace outside the stadiums directory. Keep your existing mappings.
+2. Extract your ZIP directly into `SiderAddons\content\stadiums`. Do not merge the two grounds. Installing the pack creates this layout.
 
-   ```text
-   stadiums/
-   ├── map_competitions.txt
-   ├── map_teams.txt
-   └── Touchline Arena/
-       ├── AddOn/
-       ├── Asset/
-       └── common/
-   ```
+```text
+SiderAddons/
+  content/
+    stadiums/
+      ASK Andalus Park/
+        AddOn/
+        Asset/
+        common/
+      Touchline Arena/
+        AddOn/
+        Asset/
+        common/
+```
 
-### Upgrading from v1.0.0 or the public beta
+3. Choose one mapping method for each new stadium. If a stadium already appears in your search, keep its entry.
 
-Keep your existing mapping if it already points to Touchline Arena in slot `009`. Replace the whole folder as described above. The new ZIP is a complete stadium. No changes to `sider.ini` or additional tournament downloads are needed.
+## Manual selection in map_teams.txt
+
+For both grounds, add these two lines to `SiderAddons\content\stadiums\map_teams.txt`. For one ground, add only its line.
+
+```text
+-8527, 009, Touchline Arena, Touchline Arena
+-8528, 009, ASK Andalus Park, ASK Andalus Park
+```
+
+The first numbers are manual selection placeholders. If already in use, choose different unused negative numbers. Keep **009** for both venues. The last field selects the stadium folder.
 
 ## Competition mapping
 
-**Already added Touchline Arena to `map_teams.txt`?** Keep that entry and skip to [Select the stadium in game](#select-the-stadium-in-game). You only need one mapping for manual selection.
+For a competition, add the appropriate entry to `SiderAddons\content\stadiums\map_competitions.txt`. The following example selects Touchline Arena for competition 17 and ASK Andalus Park for competition 18. **Replace 17 and 18 with your actual competition IDs.** Check for existing assignments first. Keep all three trailing commas.
 
-For manual selection, add this line once to `SiderAddons\content\stadiums\map_competitions.txt` and save the file.
+```text
+17, 009, Touchline Arena, Touchline Arena, , ,
+18, 009, ASK Andalus Park, ASK Andalus Park, , ,
+```
+
+Leave Stadium Server on automatic assignments for these mappings to apply. Picking a ground manually overrides automatic selection. The pack makes no changes to teams, competitions, final venues or saves.
+
+If you used the original Touchline Arena search entry below, you can keep it. Add just the ASK Andalus Park line from `map_teams.txt` above to find both.
 
 ```text
 0, 009, Touchline Arena, Touchline Arena, , ,
 ```
 
-Keep all three trailing commas. They leave the final three fields empty. The stadium ID is **`009`**. The first `Touchline Arena` is the display name and the second is the folder name.
-
-To assign the stadium to a specific competition, replace the first `0` with that competition’s ID. Keep `009` in the second field. Use **automatic map assignments** for competition mappings. Manual selection overrides them.
-
-### Alternative mapping in map_teams.txt
-
-If you prefer to use `map_teams.txt` for manual selection, add this line there instead. If `-8527` is already taken, choose an unused negative placeholder ID.
-
-```text
--8527, 009, Touchline Arena, Touchline Arena
-```
-
 ## Select the stadium in game
 
-Start the game with Sider and follow these steps before kickoff. These are the FL27 keys. If your game or setup uses different bindings, follow the prompts in the overlay.
+1. Before kickoff, leave the stadium on **Home Ground**. Press **Space** to open Sider.
+2. Press **1** until you reach **Stadium Server**, then **0** to reload your maps.
+3. If automatic assignments are active, press **9** for manual selection.
+4. Press **F3**, type **ANDALUS** or **TOUCHLINE**, then press **Enter**.
+5. Check the name and preview, close Sider’s overlay with **Space** and start the match.
 
-1. Press **Spacebar** to open the Sider overlay.
-2. Press **1** until you see **Stadium Server**.
-3. Press **0** to reload the mapping files.
-4. If the overlay shows automatic map assignments, press **9** to switch to **manual selection**.
-5. Press **F3**, type `Touchline` and press **Enter**.
-6. Confirm that the overlay shows **Touchline Arena**, close it with **Spacebar** and start the match.
-
-To return to automatic map assignments, press **9** again in Stadium Server.
+Press **9** again to restore automatic assignments when you finish.
 
 ## Watch the opening
 
-Start a fresh match and let the pre-match introduction run. When the game requests the supported camera sequence, it shows the aerial, entrance, roof and sideline views. The game controls the scenes that play. The day model uses Stadium Server’s seasonal AddOn folders. The night model includes the illuminated exterior.
+Let the pre-match scenes play. Touchline Arena opens with the plaza, roof and sideline. ASK Andalus Park opens with the fortress, entrance and Royal Pavilion. Try a night fixture for the illuminated exterior. The game determines which scenes play.
 
 ## Troubleshooting
 
 | Symptom | What to check |
 | --- | --- |
-| No stadium in search | Check that the line has no leading `#`. In `map_competitions.txt`, keep the trailing commas. Save and press **0** in Stadium Server, then repeat the search. |
-| Default ground appears | Check for a nested `Touchline Arena\Touchline Arena` folder and confirm the stadium ID is `009`. |
-| No new opening | Confirm Stadium Server selected Touchline Arena. Check that both camera files starting with `ent_001_view_` are in `common\demo\fixdemo\ent\cut_data` under the stadium. Other camera mods can override this sequence. |
-| Daytime grass or exterior looks wrong | Keep the full `AddOn` folder, including `addon_config.ini` and both `Summer_Day` and `Winter_Day` beneath `TouchlineGrass\009`. |
-| Score or crest looks wrong | Capture a screenshot and report the competition, teams, match time and camera. The Halo clock is disabled. |
+| No search result | Save the map, remove any leading `#` on your new line and reload with **0**. Check the commas and folder spelling. |
+| Wrong or default stadium | Check that each ground has its own folder directly under `stadiums` with no extra pack or stadium folder in between. Keep ID `009` for both. |
+| Wrong competition venue | Restore automatic assignments with **9** and check existing competition and finals mappings. |
+| No opening | Check for both `ent_001_view_` camera files under `common\demo\fixdemo\ent\cut_data`. Other camera mods or competition-specific scenes can override the intro. |
+| Dark exterior or incorrect pitch | Keep the whole `AddOn` directory and `addon_config.ini`. Check the seasonal folders under `Andalus\009` or `TouchlineGrass\009`. |
+| Missing clock on the Halo | The Halo shows scores and crests. Its clock is disabled. |
 
 ## Uninstall
 
-With the game and Sider closed, move the Touchline Arena folder out of the stadiums directory. Remove only the mapping you added. If you upgraded from an earlier version, restore the previous folder and its mapping.
+Close the game and Sider. Move only the stadium folder you want to remove out of the stadiums directory. Remove its mapping or restore the previous folder and entry.
 
 ## Credits
 
-Based on assets from the Allianz Field stadium mod. The new opening uses custom Touchline camera movements with timing and channel layout adapted from the Santiago Bernabéu stadium mod.
+Both grounds are based on assets from the Allianz Field stadium mod. Camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. See the [license and credits](README.md#license).

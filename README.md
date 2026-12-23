@@ -1,70 +1,66 @@
-# Touchline Arena
+# Touchline Stadium Pack
 
-**An 85,000-seat stadium for SP Football Life 2027, Football Life 2026 and PES 2021** · v1.1.0
+**Two fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
 
-[**Download latest release**](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases/latest) · [All versions](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases) · [Installation guide](INSTALL.md) · [Report an issue](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/issues/new/choose)
-
-![A wide architectural render of Touchline Arena showing the suspended Halo and three tiers of seating](media/arena.png)
-
-Touchline Arena is a fictional ground built for big nights and everyday kickoffs. Gold lighting runs through the roof trusses, a glass Skybridge spans the east stand, and the Touchline icon is mown into the grass at midfield.
-
-**Standalone for FL27, FL26 and PES 2021.** You need SP Football Life 2027, Football Life 2026 or PES 2021, with Sider and Stadium Server enabled. No other stadium download is required.
-
-## New in v1.1.0
-
-[Watch the 12-second opening preview](media/arena-opening.mp4) · [Download the stadium ZIP](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases/download/v1.1.0/Touchline-Arena-FL27-v1.1.0.zip)
-
-The pre-match camera starts above the stadium, cuts to the south entrance, descends over the roof and finishes at the sideline. A landscaped plaza, parkway and surrounding buildings frame the approach. At night, the canopy, façade and entrance light up.
-
-The opening runs in the game when it calls the supported pre-match sequence. The linked video is a design render. Crowd, weather and lighting vary in play. The ZIP includes both exterior models and the camera files. No extra Lua module or tournament installation is required.
-
-**Upgrading from v1.0.0?** Keep your existing maps and replace the entire stadium folder with the [new version](INSTALL.md#add-the-stadium).
-
-## Inside the arena
-
-- **The Halo** carries eight screens facing the pitch and the stands. It uses the game’s score and team crest displays.
-- **The pitch** has separate day and night grass, concentric mowing rings, a matte surround and darker green coaching areas.
-- **The stands** feature 219 custom LED boards with staggered diagonal wipes. The game supplies the pitchside advertising.
-- **The walkout** leads through a dark glass tunnel to the dugouts beneath the gold-lit roof.
-
-| East stand and Skybridge | Players’ tunnel |
+| [Touchline Arena](#touchline-arena) · 85,000 seats | [ASK Andalus Park](#ask-andalus-park) · 55,000 seats |
 | --- | --- |
-| ![Skybridge above the east stand](media/skybridge.png) | ![Glass walkout tunnel](media/tunnel.png) |
+| ![Touchline Arena and its suspended Halo](media/arena.png) | ![ASK Andalus Park with the fortress above the roofline](media/andalus.png) |
+| [Watch the opening](media/arena-opening.mp4) | [Watch the opening](media/andalus-opening.mp4) |
 
-*Architectural renders. Lighting and screen content can vary in game.* [Watch the LED rotation preview](media/led-preview.mp4)
+## Choose your download
+
+[**Touchline Stadium Pack v1.2.0**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/tag/v1.2.0) brings both grounds together. Future stadiums and updates will appear on this same [Releases page](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases).
+
+| Download | When to choose it |
+| --- | --- |
+| [**Full pack** · 532 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/Touchline-Stadium-Pack-v1.2.0.zip) | Install both stadiums in one extraction. |
+| [**ASK Andalus Park v0.5.2** · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | Add the new stadium if you already have Touchline Arena v1.1.0. |
+| [**Touchline Arena v1.1.0** · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/Touchline-Arena-FL27-v1.1.0.zip) | Install only the original arena. This is the same ZIP as the [previous release](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/tag/v1.1.0). |
+
+Each stadium runs independently. You need Sider and Stadium Server. Both include their own support files and opening cameras. No additional stadium or tournament download is required.
 
 ## Install
 
-1. Open the [latest release](https://github.com/ahmadsk-cell/Touchline-Arena-FL27/releases/latest) and download the versioned stadium ZIP under **Assets**, for example `Touchline-Arena-FL27-v1.1.0.zip`. GitHub’s automatic source archives contain the documentation and previews.
-2. Extract the ZIP into `SiderAddons\content\stadiums`. The ZIP already includes the `Touchline Arena` folder.
-3. Add the [competition mapping](INSTALL.md#competition-mapping) below to `SiderAddons\content\stadiums\map_competitions.txt` for manual selection in FL27. Keep the trailing commas. Skip this step if you already added Touchline Arena to `map_teams.txt`.
+1. Close the game and Sider. Extract your chosen ZIP into `SiderAddons\content\stadiums`. Keep each stadium in its own folder.
+2. Add the lines for the grounds you installed to `map_teams.txt` in that directory. Skip any stadium already mapped. Use other unused negative IDs if these are taken.
 
    ```text
-   0, 009, Touchline Arena, Touchline Arena, , ,
+   -8527, 009, Touchline Arena, Touchline Arena
+   -8528, 009, ASK Andalus Park, ASK Andalus Park
    ```
 
-### Select Touchline Arena in FL27
+3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **TOUCHLINE** or **ANDALUS**, then press **Enter**.
 
-Before kickoff, press **Spacebar** to open Sider and **1** until you reach Stadium Server. Press **0** to reload the maps. If automatic assignments are active, press **9** for manual selection. Press **F3**, type `Touchline` and press **Enter**.
+Both use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
 
-[Step-by-step selection guide](INSTALL.md#select-the-stadium-in-game) · [Troubleshooting](INSTALL.md#troubleshooting)
+## ASK Andalus Park
+
+A hillside fortress overlooks a 55,000-seat bowl. The Royal Pavilion faces the dugouts across an eight-point mowing pattern. The walkout, canopies and entrance carry the same cream and honey stonework. At night, the entrance opens onto a lantern-lit plaza and reflecting pool.
+
+| Royal Pavilion | Night entrance |
+| --- | --- |
+| ![Royal Pavilion facing the pitch](media/pavilion.png) | ![Stone arches and lanterns at the entrance](media/entrance.png) |
+
+The 14-second opening moves from the skyline to the entrance and into the stands. Behind the game's pitchside ads, 56 panels rotate through five project brands with diagonal wipes. [See the players’ tunnel](media/passage.png)
+
+## Touchline Arena
+
+The 85,000-seat arena has a suspended Halo showing the score and team crests, a glass Skybridge and a Touchline icon mown into midfield. Its four-shot opening takes in the plaza, roof and sideline. [Preview the 219 animated boards](media/led-preview.mp4)
+
+| East stand and Skybridge | Players’ tunnel |
+| --- | --- |
+| ![The glass Skybridge](media/skybridge.png) | ![The walkout at Touchline Arena](media/tunnel.png) |
 
 ## Compatibility and known limitations
 
-The Halo displays the match score and club crests. The score has been confirmed in play. The Halo clock remains disabled.
+The pack was checked with SP Football Life 2027 Stadium Server. Both grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
 
-The v1.1.0 ZIP passed isolated checks with FL27 Stadium Server for manual and automatic selection across 12 combinations of season, weather and lighting each. The opening assets have been seen in FL27. The standalone ZIP has not had a separate live match test. FL26 and PES 2021 players should check that their Stadium Server supports weather-specific AddOn folders and opening cameras. These new features were checked on FL27 only.
+Touchline Arena also supports Football Life 2026 and PES 2021. ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
 
 ## Credits
 
-Based on assets from the Allianz Field stadium mod. The new opening uses custom Touchline camera movements with timing and channel layout adapted from the Santiago Bernabéu stadium mod.
-
-Stadium design and branding by Touchline. The arena features Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server teams for the tools that make stadium mods possible.
-
-Touchline Arena is an independent community project. This repository hosts downloads, guides and issue reports.
+Stadium design and branding by Touchline. Both venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
 
 ## License
 
-Touchline’s original contributions to this stadium are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, modify and share them for noncommercial purposes under those terms. When sharing, include the license text or its official URL and retain the Required Notice in the license file.
-
-Third-party stadium assets, camera work, game content and trademarks remain subject to their owners’ terms.
+Touchline’s original contributions are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). When sharing, include the license text or its official URL and retain the Required Notice in the license file. Third-party assets, camera work, game content and trademarks remain subject to their owners’ terms.

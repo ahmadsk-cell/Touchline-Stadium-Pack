@@ -1,14 +1,16 @@
 ---
 name: Stadium issue
-about: Report a problem with Touchline Arena in FL27
-title: "[FL27] "
+about: Report a stadium, installation or pack issue
+title: "[Stadium] "
 ---
 
-**Arena version and FL27 version**
+**Stadium name, stadium or pack version, game version and Stadium Server version**
+
+**Which ZIP did you install?**
 
 **What happened and what did you expect?**
 
-**Teams, competition and match minute**
+**Teams, competition, selection mode and match minute**
 
 **Camera, weather, season and time of day**
 
