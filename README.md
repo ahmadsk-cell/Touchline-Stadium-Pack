@@ -1,23 +1,21 @@
 # Touchline Stadium Pack
 
-**Two fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
+**Three fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
 
-| [Touchline Arena](#touchline-arena) · 85,000 seats | [ASK Andalus Park](#ask-andalus-park) · 55,000 seats |
-| --- | --- |
-| ![Touchline Arena and its suspended Halo](media/arena.png) | ![ASK Andalus Park with the fortress above the roofline](media/andalus.png) |
-| [Watch the opening](media/arena-opening.mp4) | [Watch the opening](media/andalus-opening.mp4) |
+[![BootShapes Bridge with its curved roof and diagonal mowing pattern](media/bridge.png)](media/bridge-opening.mp4)
 
 ## Choose your download
 
-[**Touchline Stadium Pack v1.2.0**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/tag/v1.2.0) brings both grounds together. Future stadiums and updates will appear on this same [Releases page](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases).
+Already have v1.2.0? **Download BootShapes Bridge only** and add its mapping below. The other two stadiums are unchanged.
 
-| Download | When to choose it |
-| --- | --- |
-| [**Full pack** · 532 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/Touchline-Stadium-Pack-v1.2.0.zip) | Install both stadiums in one extraction. |
-| [**ASK Andalus Park v0.5.2** · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | Add the new stadium if you already have Touchline Arena v1.1.0. |
-| [**Touchline Arena v1.1.0** · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.2.0/Touchline-Arena-FL27-v1.1.0.zip) | Install only the original arena. This is the same ZIP as the [previous release](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/tag/v1.1.0). |
+| Stadium | Capacity | Download | Preview |
+| --- | ---: | --- | --- |
+| [BootShapes Bridge](#bootshapes-bridge) | 62,000 | [v0.6.0 · 244 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/BootShapes-Bridge-FL27-v0.6.0.zip) | [Fit Lab opening](media/bridge-opening.mp4) |
+| [ASK Andalus Park](#ask-andalus-park) | 55,000 | [v0.5.2 · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | [Andalus opening](media/andalus-opening.mp4) |
+| [Touchline Arena](#touchline-arena) | 85,000 | [v1.1.0 · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/Touchline-Arena-FL27-v1.1.0.zip) | [Arena opening](media/arena-opening.mp4) |
+| **All three stadiums** | | [**Pack v1.3.0 · 773 MB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/Touchline-Stadium-Pack-v1.3.0.zip) | [Checksums](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/SHA256SUMS.txt) |
 
-Each stadium runs independently. You need Sider and Stadium Server. Both include their own support files and opening cameras. No additional stadium or tournament download is required.
+Each stadium includes its own support files and opening cameras. You need Sider with Stadium Server enabled. No additional stadium or tournament download is required.
 
 ## Install
 
@@ -27,11 +25,20 @@ Each stadium runs independently. You need Sider and Stadium Server. Both include
    ```text
    -8527, 009, Touchline Arena, Touchline Arena
    -8528, 009, ASK Andalus Park, ASK Andalus Park
+   -8529, 009, BootShapes Bridge, BootShapes Bridge
    ```
 
-3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **TOUCHLINE** or **ANDALUS**, then press **Enter**.
+3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **BOOTSHAPES**, **TOUCHLINE** or **ANDALUS**, then press **Enter**.
 
-Both use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+All three use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+
+## BootShapes Bridge
+
+The 14-second opening starts with boot comparisons in the Fit Lab and pulls back over the stands. A curved roof frames 50 teal-lit suites. Diagonal mowing stripes surround the BootShapes icon at midfield, with navy artificial turf beside the dugouts. Behind the game’s pitchside ads, 58 panels rotate through five brands.
+
+| Fit Lab | Technical area |
+| --- | --- |
+| ![Boot comparison display in the gallery](media/bridge-fit-lab.png) | ![Covered dugout and navy turf](media/bridge-sideline.png) |
 
 ## ASK Andalus Park
 
@@ -53,13 +60,13 @@ The 85,000-seat arena has a suspended Halo showing the score and team crests, a 
 
 ## Compatibility and known limitations
 
-The pack was checked with SP Football Life 2027 Stadium Server. Both grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
+The pack was checked with SP Football Life 2027 Stadium Server. BootShapes Bridge v0.6.0 was tested in a live FL27 match. All three grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
 
-Touchline Arena also supports Football Life 2026 and PES 2021. ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
+Touchline Arena also supports Football Life 2026 and PES 2021. BootShapes Bridge, ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
 
 ## Credits
 
-Stadium design and branding by Touchline. Both venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
+Stadium design and branding by Touchline. All three venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
 
 ## License
 
