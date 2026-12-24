@@ -1,19 +1,20 @@
 # Touchline Stadium Pack
 
-**Three fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
+**Four fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
 
-[![BootShapes Bridge with its curved roof and diagonal mowing pattern](media/bridge.png)](media/bridge-opening.mp4)
+[![Qist Vault, looking toward the home end and its suspended screen](media/qist.png)](media/qist-opening.mp4)
 
 ## Choose your download
 
-Already have v1.2.0? **Download BootShapes Bridge only** and add its mapping below. The other two stadiums are unchanged.
+Already have v1.3.0? [**Download Qist Vault only**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Qist-Vault-FL27-v0.3.0.zip) and add its mapping below. The other three stadiums are unchanged.
 
 | Stadium | Capacity | Download | Preview |
 | --- | ---: | --- | --- |
-| [BootShapes Bridge](#bootshapes-bridge) | 62,000 | [v0.6.0 · 244 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/BootShapes-Bridge-FL27-v0.6.0.zip) | [Fit Lab opening](media/bridge-opening.mp4) |
-| [ASK Andalus Park](#ask-andalus-park) | 55,000 | [v0.5.2 · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | [Andalus opening](media/andalus-opening.mp4) |
-| [Touchline Arena](#touchline-arena) | 85,000 | [v1.1.0 · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/Touchline-Arena-FL27-v1.1.0.zip) | [Arena opening](media/arena-opening.mp4) |
-| **All three stadiums** | | [**Pack v1.3.0 · 773 MB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/Touchline-Stadium-Pack-v1.3.0.zip) | [Checksums](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.3.0/SHA256SUMS.txt) |
+| [Qist Vault](#qist-vault) | 38,400 | [v0.3.0 · 226 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Qist-Vault-FL27-v0.3.0.zip) | [Entrance to pitch](media/qist-opening.mp4) |
+| [BootShapes Bridge](#bootshapes-bridge) | 62,000 | [v0.6.0 · 244 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/BootShapes-Bridge-FL27-v0.6.0.zip) | [Fit Lab opening](media/bridge-opening.mp4) |
+| [ASK Andalus Park](#ask-andalus-park) | 55,000 | [v0.5.2 · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | [Andalus opening](media/andalus-opening.mp4) |
+| [Touchline Arena](#touchline-arena) | 85,000 | [v1.1.0 · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Touchline-Arena-FL27-v1.1.0.zip) | [Arena opening](media/arena-opening.mp4) |
+| **All four stadiums** | | [**Pack v1.4.0 · 1.01 GB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Touchline-Stadium-Pack-v1.4.0.zip) | [Checksums](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/SHA256SUMS.txt) |
 
 Each stadium includes its own support files and opening cameras. You need Sider with Stadium Server enabled. No additional stadium or tournament download is required.
 
@@ -26,13 +27,26 @@ Each stadium includes its own support files and opening cameras. You need Sider 
    -8527, 009, Touchline Arena, Touchline Arena
    -8528, 009, ASK Andalus Park, ASK Andalus Park
    -8529, 009, BootShapes Bridge, BootShapes Bridge
+   -8530, 009, Qist Vault, Qist Vault
    ```
 
-3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **BOOTSHAPES**, **TOUCHLINE** or **ANDALUS**, then press **Enter**.
+3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **QIST**, **BOOTSHAPES**, **TOUCHLINE** or **ANDALUS**, then press **Enter**.
 
-All three use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+All four use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+
+## Qist Vault
+
+A single 14-second camera move rises from the entrance, crosses the roof and drops toward The Cage. Both goal stands and the far touchline bring the crowd close to the adboards. On the dark green pitch, 28 alternating stripes fade toward the middle.
+
+| Main entrance | Supporter entrance |
+| --- | --- |
+| ![Illuminated Qist Vault entrance](media/qist-gate.png) | ![Recessed entrance with a lit lintel, handrails and doors](media/qist-entrance.png) |
+
+The 14 supporter passages have enclosed floors, walls and recessed doors. The stadium uses the game's crowd and requires no custom supporter module.
 
 ## BootShapes Bridge
+
+[![BootShapes Bridge with its curved roof and diagonal mowing pattern](media/bridge.png)](media/bridge-opening.mp4)
 
 The 14-second opening starts with boot comparisons in the Fit Lab and pulls back over the stands. A curved roof frames 50 teal-lit suites. Diagonal mowing stripes surround the BootShapes icon at midfield, with navy artificial turf beside the dugouts. Behind the game’s pitchside ads, 58 panels rotate through five brands.
 
@@ -60,13 +74,13 @@ The 85,000-seat arena has a suspended Halo showing the score and team crests, a 
 
 ## Compatibility and known limitations
 
-The pack was checked with SP Football Life 2027 Stadium Server. BootShapes Bridge v0.6.0 was tested in a live FL27 match. All three grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
+The pack was checked with SP Football Life 2027 Stadium Server. BootShapes Bridge v0.6.0 was tested in a live FL27 match. Qist Vault was tested in FL27 before its final entrance revision. The revised passages passed offline visibility checks and still need in-game confirmation. All four grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
 
-Touchline Arena also supports Football Life 2026 and PES 2021. BootShapes Bridge, ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
+Touchline Arena also supports Football Life 2026 and PES 2021. Qist Vault, BootShapes Bridge, ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
 
 ## Credits
 
-Stadium design and branding by Touchline. All three venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
+Stadium design and branding by Touchline. All four venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
 
 ## License
 
