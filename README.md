@@ -19,6 +19,18 @@ Already have v1.4.0? [**Download Prologue Pitch only · 284 MB**](https://github
 
 Each stadium includes its own support files and opening cameras. You need Sider with Stadium Server enabled. No additional stadium or tournament download is required.
 
+## Stadium IDs
+
+| Stadium folder | FL27 stadium ID | Manual ID in `map_teams.txt` |
+| --- | --- | --- |
+| Touchline Arena | `009` | `-8527` |
+| ASK Andalus Park | `009` | `-8528` |
+| BootShapes Bridge | `009` | `-8529` |
+| Qist Vault | `009` | `-8530` |
+| Prologue Pitch | `009` | `-8531` |
+
+Stadium Server uses the folder name to distinguish venues that share `009`. For [manual selection](INSTALL.md#manual-selection-in-map_teamstxt), use an unused negative ID if one above is taken. For [competition mapping](INSTALL.md#competition-mapping), put the competition ID first, keep `009` second and use the exact stadium folder name.
+
 ## Install
 
 1. Close the game and Sider. Extract your chosen ZIP into `SiderAddons\content\stadiums`. Keep each stadium in its own folder.
