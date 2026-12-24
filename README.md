@@ -1,20 +1,21 @@
 # Touchline Stadium Pack
 
-**Four fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
+**Five fictional stadiums for Sider Stadium Server** · [Download the full pack](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) · [Install and select a stadium](INSTALL.md) · [All releases](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases)
 
-[![Qist Vault, looking toward the home end and its suspended screen](media/qist.png)](media/qist-opening.mp4)
+[![Prologue Pitch looking over the lake](media/prologue.png)](media/prologue-opening.mp4)
 
 ## Choose your download
 
-Already have v1.3.0? [**Download Qist Vault only**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Qist-Vault-FL27-v0.3.0.zip) and add its mapping below. The other three stadiums are unchanged.
+Already have v1.4.0? [**Download Prologue Pitch only · 284 MB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/Prologue-Pitch-FL27-v0.1.0.zip) and add its mapping below. The other four stadiums are unchanged.
 
 | Stadium | Capacity | Download | Preview |
 | --- | ---: | --- | --- |
-| [Qist Vault](#qist-vault) | 38,400 | [v0.3.0 · 226 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Qist-Vault-FL27-v0.3.0.zip) | [Entrance to pitch](media/qist-opening.mp4) |
-| [BootShapes Bridge](#bootshapes-bridge) | 62,000 | [v0.6.0 · 244 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/BootShapes-Bridge-FL27-v0.6.0.zip) | [Fit Lab opening](media/bridge-opening.mp4) |
-| [ASK Andalus Park](#ask-andalus-park) | 55,000 | [v0.5.2 · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | [Andalus opening](media/andalus-opening.mp4) |
-| [Touchline Arena](#touchline-arena) | 85,000 | [v1.1.0 · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Touchline-Arena-FL27-v1.1.0.zip) | [Arena opening](media/arena-opening.mp4) |
-| **All four stadiums** | | [**Pack v1.4.0 · 1.01 GB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/Touchline-Stadium-Pack-v1.4.0.zip) | [Checksums](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.4.0/SHA256SUMS.txt) |
+| [Prologue Pitch](#prologue-pitch) | 12,400 | [v0.1.0 · 284 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/Prologue-Pitch-FL27-v0.1.0.zip) | [Lakeside opening](media/prologue-opening.mp4) |
+| [Qist Vault](#qist-vault) | 38,400 | [v0.3.0 · 226 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/Qist-Vault-FL27-v0.3.0.zip) | [Entrance to pitch](media/qist-opening.mp4) |
+| [BootShapes Bridge](#bootshapes-bridge) | 62,000 | [v0.6.0 · 244 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/BootShapes-Bridge-FL27-v0.6.0.zip) | [Fit Lab opening](media/bridge-opening.mp4) |
+| [ASK Andalus Park](#ask-andalus-park) | 55,000 | [v0.5.2 · 275 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/ASK-Andalus-Park-FL27-v0.5.2.zip) | [Andalus opening](media/andalus-opening.mp4) |
+| [Touchline Arena](#touchline-arena) | 85,000 | [v1.1.0 · 251 MB](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/Touchline-Arena-FL27-v1.1.0.zip) | [Arena opening](media/arena-opening.mp4) |
+| **All five stadiums** | | [**Pack v1.5.0 · 1.30 GB**](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/Touchline-Stadium-Pack-v1.5.0.zip) | [Checksums](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/download/v1.5.0/SHA256SUMS.txt) |
 
 Each stadium includes its own support files and opening cameras. You need Sider with Stadium Server enabled. No additional stadium or tournament download is required.
 
@@ -28,13 +29,26 @@ Each stadium includes its own support files and opening cameras. You need Sider 
    -8528, 009, ASK Andalus Park, ASK Andalus Park
    -8529, 009, BootShapes Bridge, BootShapes Bridge
    -8530, 009, Qist Vault, Qist Vault
+   -8531, 009, Prologue Pitch, Prologue Pitch
    ```
 
-3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **QIST**, **BOOTSHAPES**, **TOUCHLINE** or **ANDALUS**, then press **Enter**.
+3. In FL27 before kickoff, press **Space** and cycle with **1** to Stadium Server. Press **0** to reload. If automatic selection is on, press **9**. Press **F3**, type **PROLOGUE**, **QIST**, **BOOTSHAPES**, **TOUCHLINE** or **ANDALUS**, then press **Enter**.
 
-All four use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+All five use stadium ID `009`. Stadium Server selects the folder by name. [Competition mapping](INSTALL.md#competition-mapping) · [Upgrading](INSTALL.md#add-the-stadium) · [Troubleshooting](INSTALL.md#troubleshooting)
+
+## Prologue Pitch
+
+Prologue Pitch seats 12,400 on three sides of the field. The open end looks across a lake to pine woods and mountain peaks. The 14-second opening rises over the timber entrance and drops toward the lakeside goal. The Prologue icon is mown into the centre circle.
+
+| Timber canopy and suspended lights | Players’ tunnel |
+| --- | --- |
+| ![Slatted ceiling, trusses and suspended floodlight rail](media/prologue-roof.png) | ![Timber walkout with dark rubber flooring and a single illuminated Prologue mark](media/prologue-walkout.png) |
+
+The [26 hospitality suites](media/prologue-suites.png) have backlit mountain panels. The tunnel has a textured rubber floor with brass edging. [Watch the opening](media/prologue-opening.mp4).
 
 ## Qist Vault
+
+[![Qist Vault, looking toward the home end and its suspended screen](media/qist.png)](media/qist-opening.mp4)
 
 A single 14-second camera move rises from the entrance, crosses the roof and drops toward The Cage. Both goal stands and the far touchline bring the crowd close to the adboards. On the dark green pitch, 28 alternating stripes fade toward the middle.
 
@@ -74,13 +88,13 @@ The 85,000-seat arena has a suspended Halo showing the score and team crests, a 
 
 ## Compatibility and known limitations
 
-The pack was checked with SP Football Life 2027 Stadium Server. BootShapes Bridge v0.6.0 was tested in a live FL27 match. Qist Vault was tested in FL27 before its final entrance revision. The revised passages passed offline visibility checks and still need in-game confirmation. All four grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
+The pack was checked with SP Football Life 2027 Stadium Server. Prologue Pitch was tested in FL27 before the final tunnel, roof and lighting changes. Those changes passed offline geometry checks and await live confirmation. The lake reflections are baked. BootShapes Bridge v0.6.0 was tested in a live FL27 match. Qist Vault was tested in FL27 before its final entrance revision. The revised passages passed offline visibility checks and still need in-game confirmation. All five grounds passed offline manual and automatic selection checks together across 12 combinations of season, weather and time of day. The latest Andalus exterior lighting still needs live match confirmation. The Royal Pavilion's 60 seats have no spectator assignments. The Touchline Arena Halo clock is disabled.
 
-Touchline Arena also supports Football Life 2026 and PES 2021. Qist Vault, BootShapes Bridge, ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
+Touchline Arena also supports Football Life 2026 and PES 2021. Prologue Pitch, Qist Vault, BootShapes Bridge, ASK Andalus Park and the combined pack have not been verified on those versions. Opening scenes depend on the match and installed camera mods. Images and videos are design renders. [Report an issue](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/issues/new/choose)
 
 ## Credits
 
-Stadium design and branding by Touchline. All four venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
+Stadium design and branding by Touchline. All five venues are based on assets from the Allianz Field stadium mod. Opening camera timing and channel layout are adapted from the Santiago Bernabéu stadium mod. The boards feature Touchline, Prologue, BootShapes, ASK Andalus and Qist. Thanks to the SP Football Life, Sider and Stadium Server communities.
 
 ## License
 
