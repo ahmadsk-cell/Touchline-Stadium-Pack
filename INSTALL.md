@@ -6,7 +6,7 @@ Use Sider with Stadium Server enabled. These paths and keys are for SP Football 
 
 Open the [latest release](https://github.com/ahmadsk-cell/Touchline-Stadium-Pack/releases/latest) and choose the pack or an individual stadium under **Assets**. GitHub’s automatic **Source code** archives only contain the guides and previews.
 
-Already have v1.5.0? Download only Prologue Pitch v0.1.1. Replace the old Prologue Pitch folder and keep your current mapping. The other four stadiums are unchanged. Each ground is standalone. No extra stadium, tournament, Python installation or separate Lua module is needed.
+**Upgrading from v1.5.0?** With the game and Sider closed, replace the folders for BootShapes Bridge, ASK Andalus Park, Qist Vault and Prologue Pitch. Keep your existing mappings. Touchline Arena is unchanged. Each ground is standalone. No extra stadium, tournament, Python installation or separate Lua module is needed.
 
 To verify a ZIP, compare its hash with the matching line in `SHA256SUMS.txt` on the same release. Substitute the filename you downloaded.
 
